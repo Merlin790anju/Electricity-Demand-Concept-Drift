@@ -1,0 +1,13 @@
+Period,Model,Observations,MAE,RMSE
+Overall,Baseline RF,28050,2836.63,4035.93
+Overall,Incremental SGD,28050,2946.79,4247.14
+Overall,Rolling Window RF,28050,2997.27,4435.55
+Overall,ADWIN-Triggered SGD,28050,2957.02,4251.65
+Detected-Change,Baseline RF,20,2553.94,3699.72
+Detected-Change,Incremental SGD,20,2176.43,2545.75
+Detected-Change,Rolling Window RF,20,3150.97,3999.48
+Detected-Change,ADWIN-Triggered SGD,20,2145.3,2532.27
+Normal,Baseline RF,28030,2836.84,4036.16
+Normal,Incremental SGD,28030,2947.34,4248.11
+Normal,Rolling Window RF,28030,2997.16,4435.85
+Normal,ADWIN-Triggered SGD,28030,2957.6,4252.63
