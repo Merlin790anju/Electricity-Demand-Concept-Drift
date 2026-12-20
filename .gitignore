@@ -2,23 +2,38 @@
 env/
 venv/
 .venv/
+ENV/
+env.bak/
+venv.bak/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Raw original dataset (711 MB)
 dataset/LD2011_2014.txt
+dataset/*.txt
 
-# Secrets and environment variables
+# Secrets
 .env
+.envrc
 .streamlit/secrets.toml
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
 
 # Editor and system files
 .vscode/
+.idea/
 .DS_Store
 Thumbs.db
+tempCodeRunnerFile.py
 
-# Jupyter checkpoints
+# Jupyter
 .ipynb_checkpoints/
